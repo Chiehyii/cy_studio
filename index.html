@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CY Studio — 網頁開發顧問、UI/UX 設計與企業 RAG AI 智能助理建置。莫蘭迪美學 × 極簡主義，打造高質感數位體驗。" />
+  <title>CY Studio | 網頁開發 × AI 整合 × UI/UX 設計</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════ NAV ═══════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">CY<span class="logo-dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">關於</a></li>
+        <li><a href="#services" class="nav-link">服務</a></li>
+        <li><a href="#portfolio" class="nav-link">作品集</a></li>
+        <li><a href="#process" class="nav-link">合作流程</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">開始合作</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="開啟選單">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-blobs" aria-hidden="true">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+    <div class="hero-container">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for Projects
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-line reveal-up" style="--delay:0.1s">讓你的品牌</span>
+        <span class="hero-line hero-typewriter reveal-up" style="--delay:0.25s">
+          <span id="typewriter-text"></span><span class="cursor" aria-hidden="true">|</span>
+        </span>
+        <span class="hero-line reveal-up" style="--delay:0.4s">在數位世界發光</span>
+      </h1>
+      <p class="hero-subtitle reveal-up" style="--delay:0.55s">
+        網頁開發顧問 &times; UI/UX 設計 &times; 企業 AI 智能助理<br />
+        從視覺美學到技術深度，一站式打造你的數位競爭力
+      </p>
+      <div class="hero-actions reveal-up" style="--delay:0.7s">
+        <a href="#portfolio" class="btn btn-primary">查看作品集</a>
+        <a href="#contact" class="btn btn-ghost">洽談合作 <span class="arrow">→</span></a>
+      </div>
+      <div class="hero-stats reveal-up" style="--delay:0.85s">
+        <div class="stat-item">
+          <div class="stat-number"><span class="counter" data-target="15">0</span><span>+</span></div>
+          <div class="stat-label">完成專案</div>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat-item">
+          <div class="stat-number"><span class="counter" data-target="100">0</span><span>%</span></div>
+          <div class="stat-label">客戶滿意度</div>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat-item">
+          <div class="stat-number"><span class="counter" data-target="3">0</span><span>+</span></div>
+          <div class="stat-label">年開發經驗</div>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="向下捲動">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </a>
+  </section>
+
+  <!-- ═══════════════════════════════ ABOUT ════════════════════════════════ -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual reveal" aria-hidden="true">
+          <div class="avatar-card">
+            <div class="avatar-ring">
+              <div class="avatar-inner">CY</div>
+            </div>
+            <div class="floating-chip chip-1">UI/UX Design</div>
+            <div class="floating-chip chip-2">RAG · AI</div>
+            <div class="floating-chip chip-3">React · Vue</div>
+            <div class="about-deco-circle c1"></div>
+            <div class="about-deco-circle c2"></div>
+          </div>
+        </div>
+        <div class="about-content reveal">
+          <div class="label">About Me</div>
+          <h2 class="section-title">
+            不只是工程師<br />
+            更是你的<em class="accent-em">數位夥伴</em>
+          </h2>
+          <p class="body-text">
+            Hi，我是 CY，專注於 <strong>網頁開發顧問</strong> 與 <strong>企業 AI 整合</strong> 的自由工作者。
+            我相信好技術必須服務於好體驗，因此每個專案都從你的商業目標出發，
+            搭配莫蘭迪美學與極簡主義設計哲學，打造讓使用者真正願意停留的產品。
+          </p>
+          <p class="body-text">
+            在 AI 浪潮下，我幫助企業落地 RAG 智能助理——讓 AI 真正理解你的業務文檔，
+            精準回答，而非隨意瞎編。每一行程式碼，都為你的業務目標服務。
+          </p>
+          <div class="skill-chips">
+            <span>Vue.js 3</span>
+            <span>React</span>
+            <span>Python / FastAPI</span>
+            <span>RAG 架構</span>
+            <span>UI/UX 設計</span>
+            <span>Figma</span>
+            <span>向量資料庫</span>
+            <span>RWD 開發</span>
+            <span>SEO 優化</span>
+            <span>GSAP 動效</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ SERVICES ══════════════════════════════ -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="label">Services</div>
+        <h2 class="section-title">兩大核心服務</h2>
+        <p class="section-desc">從視覺設計到 AI 智能，全面強化你的數位競爭力</p>
+      </div>
+      <div class="services-grid">
+
+        <!-- Service 01 -->
+        <article class="service-card reveal">
+          <div class="service-number">01</div>
+          <div class="service-icon-wrap">
+            <svg class="service-icon" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="6" y="10" width="44" height="30" rx="4" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M18 48h20M22 40v8M34 40v8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M16 26l6 6 12-12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="service-title">網頁開發顧問<br />與 UI/UX 設計</h3>
+          <p class="service-desc-text">
+            拒絕死板套版，以莫蘭迪柔和色調與極簡主義美學，
+            打造耐看、優雅、高質感的網頁體驗。
+          </p>
+          <ul class="service-features">
+            <li>
+              <span class="feat-bullet">✦</span>
+              <div>
+                <strong>服務項目</strong>
+                <span>形象官網、互動式專案網站、Web App 前端介面開發</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-bullet">✦</span>
+              <div>
+                <strong>視覺美學</strong>
+                <span>莫蘭迪色調 × 極簡主義，拒絕千篇一律的套版設計</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-bullet">✦</span>
+              <div>
+                <strong>流暢 RWD</strong>
+                <span>手機、平板、桌機完美自適應，像素級還原設計稿</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-bullet">✦</span>
+              <div>
+                <strong>微動效 & 轉場</strong>
+                <span>細緻互動提升使用者停留時間與品牌印象</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-bullet">✦</span>
+              <div>
+                <strong>效能 & SEO</strong>
+                <span>乾淨程式架構，優化載入速度與搜尋引擎排名</span>
+              </div>
+            </li>
+          </ul>
+          <div class="service-tags">
+            <span>Vue.js</span><span>React</span><span>Figma</span><span>GSAP</span><span>Tailwind</span>
+          </div>
+          <a href="#contact" class="service-cta">開始討論 →</a>
+        </article>
+
+        <!-- Service 02 -->
+        <article class="service-card service-card-ai reveal">
+          <div class="service-number">02</div>
+          <div class="service-icon-wrap">
+            <svg class="service-icon" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="28" cy="28" r="12" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="28" cy="28" r="4" fill="currentColor"/>
+              <path d="M28 6v8M28 42v8M6 28h8M42 28h8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M12.69 12.69l5.66 5.66M37.66 37.66l5.66 5.66M12.69 43.31l5.66-5.66M37.66 18.34l5.66-5.66" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="service-title">企業專屬<br />RAG AI 智能助理</h3>
+          <p class="service-desc-text">
+            告別 AI 瞎編，以 RAG 先端架構讓 AI 100% 根據您的文檔精準回答，
+            真正落地可用的企業級智能助理。
+          </p>
+          <ul class="service-features">
+            <li>
+              <span class="feat-bullet">✦</span>
+              <div>
+                <strong>服務項目</strong>
+                <span>網頁內嵌式 AI 客服、內部文檔智慧檢索系統</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-bullet">✦</span>
+              <div>
+                <strong>RAG 先端架構</strong>
+                <span>告別 AI 幻覺，讓 AI 根據你的文檔精確回答</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-bullet">✦</span>
+              <div>
+                <strong>Semantic ID 語意標籤</strong>
+                <span>LIFE / STUDY / CAREER 語意分類，檢索更快更準</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-bullet">✦</span>
+              <div>
+                <strong>彈性 API 串接</strong>
+                <span>OpenAI / Gemini / Claude，依預算與需求靈活選型</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-bullet">✦</span>
+              <div>
+                <strong>高效向量資料庫</strong>
+                <span>Milvus / Qdrant / ChromaDB，億級向量毫秒級搜尋</span>
+              </div>
+            </li>
+          </ul>
+          <div class="service-tags">
+            <span>Python</span><span>FastAPI</span><span>RAG</span><span>Milvus</span><span>OpenAI</span>
+          </div>
+          <a href="#contact" class="service-cta">開始討論 →</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ PORTFOLIO ══════════════════════════════ -->
+  <section id="portfolio">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="label">Portfolio</div>
+        <h2 class="section-title">精選作品集</h2>
+        <p class="section-desc">每個專案背後，都是一段解決真實問題的旅程</p>
+      </div>
+      <div class="portfolio-filter reveal">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="web">網頁開發</button>
+        <button class="filter-btn" data-filter="ai">AI 系統</button>
+        <button class="filter-btn" data-filter="design">UI/UX 設計</button>
+      </div>
+      <div class="portfolio-grid">
+
+        <!-- Project 1 -->
+        <article class="pf-item reveal" data-category="ai">
+          <div class="pf-card">
+            <div class="pf-visual pf-visual-ai1" aria-hidden="true">
+              <div class="vis-ai-network">
+                <div class="ai-node n1"></div>
+                <div class="ai-node n2"></div>
+                <div class="ai-node n3"></div>
+                <div class="ai-node n4"></div>
+                <div class="ai-node n5"></div>
+                <svg class="ai-edges" viewBox="0 0 200 160" preserveAspectRatio="none">
+                  <line x1="100" y1="80" x2="30" y2="30" stroke="currentColor" stroke-opacity="0.4" stroke-width="1.5"/>
+                  <line x1="100" y1="80" x2="170" y2="30" stroke="currentColor" stroke-opacity="0.4" stroke-width="1.5"/>
+                  <line x1="100" y1="80" x2="30" y2="130" stroke="currentColor" stroke-opacity="0.4" stroke-width="1.5"/>
+                  <line x1="100" y1="80" x2="170" y2="130" stroke="currentColor" stroke-opacity="0.4" stroke-width="1.5"/>
+                </svg>
+              </div>
+              <div class="pf-overlay">
+                <span class="pf-view-btn">查看詳情</span>
+              </div>
+            </div>
+            <div class="pf-info">
+              <div class="pf-tags">
+                <span class="tag-ai">AI 系統</span>
+                <span>RAG</span>
+                <span>Python</span>
+              </div>
+              <h3>大專院校 AI 獎學金<br />語意檢索系統</h3>
+              <p>以 RAG 架構與 Semantic ID 語意標籤分類，解決海量規章文檔精準檢索難題，大幅降低人工諮詢成本。</p>
+              <div class="pf-tech-row">
+                <span>FastAPI</span><span>Milvus</span><span>OpenAI API</span><span>Semantic ID</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="pf-item reveal" data-category="web design">
+          <div class="pf-card">
+            <div class="pf-visual pf-visual-web1" aria-hidden="true">
+              <div class="vis-browser">
+                <div class="browser-bar">
+                  <span class="dot d-r"></span><span class="dot d-y"></span><span class="dot d-g"></span>
+                </div>
+                <div class="browser-body">
+                  <div class="bb-hero"></div>
+                  <div class="bb-cols">
+                    <div class="bb-col bb-wide"></div>
+                    <div class="bb-col"></div>
+                  </div>
+                  <div class="bb-row"></div>
+                  <div class="bb-row short"></div>
+                </div>
+              </div>
+              <div class="pf-overlay">
+                <span class="pf-view-btn">查看詳情</span>
+              </div>
+            </div>
+            <div class="pf-info">
+              <div class="pf-tags">
+                <span class="tag-web">網頁開發</span>
+                <span class="tag-design">UI/UX</span>
+                <span>Vue.js</span>
+              </div>
+              <h3>室內設計工作室<br />品牌形象官網</h3>
+              <p>以莫蘭迪色調打造極簡形象官網，搭配 GSAP 滾動動效與 Lenis 平滑捲動，完美詮釋品牌質感。</p>
+              <div class="pf-tech-row">
+                <span>Vue 3</span><span>GSAP</span><span>Figma</span><span>RWD</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="pf-item reveal" data-category="web">
+          <div class="pf-card">
+            <div class="pf-visual pf-visual-web2" aria-hidden="true">
+              <div class="vis-dashboard">
+                <div class="dash-header"></div>
+                <div class="dash-stats">
+                  <div class="dash-stat-card"></div>
+                  <div class="dash-stat-card"></div>
+                  <div class="dash-stat-card"></div>
+                </div>
+                <div class="dash-chart"></div>
+              </div>
+              <div class="pf-overlay">
+                <span class="pf-view-btn">查看詳情</span>
+              </div>
+            </div>
+            <div class="pf-info">
+              <div class="pf-tags">
+                <span class="tag-web">網頁開發</span>
+                <span>Web App</span>
+                <span>React</span>
+              </div>
+              <h3>活動報名與票務<br />管理 Web App</h3>
+              <p>為教育機構打造的多角色報名管理平台，支援即時通知、資料匯出、付款串接，管理效率提升 60%。</p>
+              <div class="pf-tech-row">
+                <span>React</span><span>Node.js</span><span>PostgreSQL</span><span>Stripe</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="pf-item reveal" data-category="ai">
+          <div class="pf-card">
+            <div class="pf-visual pf-visual-ai2" aria-hidden="true">
+              <div class="vis-chat">
+                <div class="chat-msg user">請問退費政策？</div>
+                <div class="chat-msg ai">根據規章第三條，您可在...</div>
+                <div class="chat-msg user">謝謝！有幫助到</div>
+                <div class="chat-msg ai typing">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+              <div class="pf-overlay">
+                <span class="pf-view-btn">查看詳情</span>
+              </div>
+            </div>
+            <div class="pf-info">
+              <div class="pf-tags">
+                <span class="tag-ai">AI 系統</span>
+                <span>RAG</span>
+                <span>客服機器人</span>
+              </div>
+              <h3>電商平台內嵌式<br />AI 智能客服系統</h3>
+              <p>串接企業 FAQ 文檔與商品資料庫，建立高準確率 RAG 客服助理，客服回應速度提升 80%，人力成本降低 40%。</p>
+              <div class="pf-tech-row">
+                <span>Python</span><span>ChromaDB</span><span>OpenAI</span><span>FastAPI</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ TECH STACK ══════════════════════════════ -->
+  <section id="tech">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="label">Tech Stack</div>
+        <h2 class="section-title">技術工具箱</h2>
+        <p class="section-desc">精選且持續精進的技術組合，確保每個專案都以最適合的工具打造</p>
+      </div>
+      <div class="tech-grid">
+        <div class="tech-group reveal">
+          <h4 class="tech-group-title">前端開發</h4>
+          <div class="tech-items">
+            <div class="tech-item"><span class="ti-icon">⚡</span> Vue.js 3</div>
+            <div class="tech-item"><span class="ti-icon">⚛</span> React</div>
+            <div class="tech-item"><span class="ti-icon">🎨</span> Figma</div>
+            <div class="tech-item"><span class="ti-icon">✨</span> GSAP</div>
+            <div class="tech-item"><span class="ti-icon">🌊</span> Tailwind CSS</div>
+            <div class="tech-item"><span class="ti-icon">📐</span> TypeScript</div>
+          </div>
+        </div>
+        <div class="tech-group reveal">
+          <h4 class="tech-group-title">後端 & AI</h4>
+          <div class="tech-items">
+            <div class="tech-item"><span class="ti-icon">🐍</span> Python</div>
+            <div class="tech-item"><span class="ti-icon">⚡</span> FastAPI</div>
+            <div class="tech-item"><span class="ti-icon">🤖</span> OpenAI API</div>
+            <div class="tech-item"><span class="ti-icon">💎</span> Gemini API</div>
+            <div class="tech-item"><span class="ti-icon">🔗</span> LangChain</div>
+            <div class="tech-item"><span class="ti-icon">🧠</span> RAG 架構</div>
+          </div>
+        </div>
+        <div class="tech-group reveal">
+          <h4 class="tech-group-title">資料庫 & 部署</h4>
+          <div class="tech-items">
+            <div class="tech-item"><span class="ti-icon">🗃</span> Milvus</div>
+            <div class="tech-item"><span class="ti-icon">📦</span> Qdrant</div>
+            <div class="tech-item"><span class="ti-icon">🔵</span> ChromaDB</div>
+            <div class="tech-item"><span class="ti-icon">🐘</span> PostgreSQL</div>
+            <div class="tech-item"><span class="ti-icon">🐳</span> Docker</div>
+            <div class="tech-item"><span class="ti-icon">☁️</span> Cloud Deploy</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ PROCESS ══════════════════════════════ -->
+  <section id="process">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="label">How I Work</div>
+        <h2 class="section-title">合作流程</h2>
+        <p class="section-desc">透明、高效的工作方式，讓你全程掌握專案進度</p>
+      </div>
+      <div class="process-track">
+        <div class="process-step reveal">
+          <div class="ps-number">01</div>
+          <div class="ps-body">
+            <h3>需求溝通</h3>
+            <p>深入了解你的品牌定位、商業目標與使用情境，確立專案方向、技術選型與交付範疇。</p>
+          </div>
+        </div>
+        <div class="process-connector reveal" aria-hidden="true">
+          <svg viewBox="0 0 60 24" fill="none"><path d="M0 12h52M44 4l16 8-16 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="process-step reveal">
+          <div class="ps-number">02</div>
+          <div class="ps-body">
+            <h3>設計規劃</h3>
+            <p>以 Figma 打造高保真原型，確認視覺語言、互動邏輯與資訊架構，在開發前讓你看見成品樣貌。</p>
+          </div>
+        </div>
+        <div class="process-connector reveal" aria-hidden="true">
+          <svg viewBox="0 0 60 24" fill="none"><path d="M0 12h52M44 4l16 8-16 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="process-step reveal">
+          <div class="ps-number">03</div>
+          <div class="ps-body">
+            <h3>開發執行</h3>
+            <p>分里程碑交付，每週同步進度。程式碼整潔可維護，全程確保效能、安全性與跨裝置相容性。</p>
+          </div>
+        </div>
+        <div class="process-connector reveal" aria-hidden="true">
+          <svg viewBox="0 0 60 24" fill="none"><path d="M0 12h52M44 4l16 8-16 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="process-step reveal">
+          <div class="ps-number">04</div>
+          <div class="ps-body">
+            <h3>上線支援</h3>
+            <p>協助部署上線、提供完整操作說明與後續維護支援，確保專案在真實環境中穩定運行。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ FAQ ══════════════════════════════ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="label">FAQ</div>
+        <h2 class="section-title">常見問題</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item reveal">
+          <summary class="faq-question">
+            <span>我只有模糊的想法，還不確定技術可行性，可以先諮詢嗎？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </summary>
+          <p class="faq-answer">當然可以！初次諮詢完全免費。你只需要帶著你的商業目標和想解決的問題來，我會幫你釐清需求、評估技術方案，並提供可行的執行建議。</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary class="faq-question">
+            <span>一個專案大概需要多久時間？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </summary>
+          <p class="faq-answer">依專案規模而定。一般形象官網約 2–4 週；複雜 Web App 或 AI 系統約 4–8 週。在需求溝通後，我會提供詳細的時程規劃讓你預覽。</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary class="faq-question">
+            <span>RAG AI 助理跟直接用 ChatGPT 有什麼不同？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </summary>
+          <p class="faq-answer">一般 ChatGPT 基於訓練資料回答，容易「瞎編」與你業務無關的內容。RAG 架構會先從你的專屬文檔中檢索最相關的資訊，再讓 AI 根據這些資訊回答——確保 AI 只說你文件裡有的事，適用於客服、法規查詢、內部知識庫等需要高準確率的場景。</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary class="faq-question">
+            <span>專案完成後是否提供後續維護服務？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </summary>
+          <p class="faq-answer">提供！我提供月費制維護方案，包含定期安全性更新、效能監控、小幅內容修改等。交付後也會附上完整說明文件，讓你的團隊能夠自行處理基本更新。</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary class="faq-question">
+            <span>合作過程中如何保持溝通？</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </summary>
+          <p class="faq-answer">依你的習慣選擇溝通管道（LINE、Slack、Google Meet 均可）。開發期間每週至少一次進度同步，重要節點會主動提前告知。我重視透明度——你永遠知道目前進度在哪裡。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ CONTACT ══════════════════════════════ -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="label">Contact</div>
+          <h2 class="section-title">讓我們開始<br /><em class="accent-em">一次對話</em></h2>
+          <p class="body-text">
+            無論是網頁開發、UI/UX 設計，還是企業 AI 整合，歡迎告訴我你的想法。
+            我通常在 24 小時內回覆。
+          </p>
+          <div class="contact-links">
+            <a href="mailto:chiehyii02@gmail.com" class="contact-link">
+              <span class="cl-icon">✉</span>
+              <span>chiehyii02@gmail.com</span>
+            </a>
+            <!-- <a href="#" class="contact-link">
+              <span class="cl-icon">💼</span>
+              <span>LinkedIn Profile</span>
+            </a>
+            <a href="#" class="contact-link">
+              <span class="cl-icon">🐙</span>
+              <span>GitHub</span>
+            </a> -->
+          </div>
+          <div class="contact-availability">
+            <span class="avail-dot"></span>
+            <span>目前開放接案中，歡迎洽談</span>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label class="form-label" for="name">姓名 <span class="req">*</span></label>
+                <input class="form-input" type="text" id="name" name="name" placeholder="王小明" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="email">電子信箱 <span class="req">*</span></label>
+                <input class="form-input" type="email" id="email" name="email" placeholder="hello@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="type">合作類型</label>
+              <select class="form-input form-select" id="type" name="type">
+                <option value="">請選擇...</option>
+                <option>網頁開發 / UI/UX 設計</option>
+                <option>企業 RAG AI 智能助理</option>
+                <option>兩者皆有興趣</option>
+                <option>其他諮詢</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="message">告訴我你的想法 <span class="req">*</span></label>
+              <textarea class="form-input form-textarea" id="message" name="message" placeholder="簡單描述您的專案需求、預算範圍、或任何問題...&#10;&#10;越詳細越好，讓我能給你最有價值的回覆 :)" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <span class="btn-text">送出訊息 ✦</span>
+              <span class="btn-loading" hidden>傳送中...</span>
+            </button>
+            <div class="form-success" id="formSuccess" hidden>
+              <span>✓</span> 訊息已送出！我會在 24 小時內回覆你。
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ FOOTER ══════════════════════════════ -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <span class="nav-logo">CY<span class="logo-dot">.</span></span>
+          <p>網頁開發顧問 × AI 整合<br />打造有溫度的數位體驗</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#about">關於我</a>
+          <a href="#services">服務項目</a>
+          <a href="#portfolio">作品集</a>
+          <a href="#process">合作流程</a>
+          <a href="#faq">常見問題</a>
+          <a href="#contact">聯繫我</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 CY Studio. Crafted with ♥ &amp; Morandi Aesthetics.</p>
+        <p class="footer-tagline">每一個像素，都有其意義。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
