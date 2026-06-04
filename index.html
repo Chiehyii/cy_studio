@@ -276,7 +276,7 @@
 
         <!-- Project 1 -->
         <article class="pf-item reveal" data-category="ai">
-          <div class="pf-card">
+          <div class="pf-card" data-project="ai1">
             <div class="pf-visual pf-visual-ai1" aria-hidden="true">
               <div class="vis-ai-network">
                 <div class="ai-node n1"></div>
@@ -312,7 +312,7 @@
 
         <!-- Project 2 -->
         <article class="pf-item reveal" data-category="web design">
-          <div class="pf-card">
+          <div class="pf-card" data-project="web1">
             <div class="pf-visual pf-visual-web1" aria-hidden="true">
               <div class="vis-browser">
                 <div class="browser-bar">
@@ -349,7 +349,7 @@
 
         <!-- Project 3 -->
         <article class="pf-item reveal" data-category="web">
-          <div class="pf-card">
+          <div class="pf-card" data-project="web2">
             <div class="pf-visual pf-visual-web2" aria-hidden="true">
               <div class="vis-dashboard">
                 <div class="dash-header"></div>
@@ -381,7 +381,7 @@
 
         <!-- Project 4 -->
         <article class="pf-item reveal" data-category="ai">
-          <div class="pf-card">
+          <div class="pf-card" data-project="ai2">
             <div class="pf-visual pf-visual-ai2" aria-hidden="true">
               <div class="vis-chat">
                 <div class="chat-msg user">請問退費政策？</div>
@@ -625,6 +625,39 @@
       </div>
     </div>
   </section>
+
+  <!-- ═══════════════════════════════ PROJECT MODAL ══════════════════════════════ -->
+  <div id="projectModal" class="modal-backdrop" aria-modal="true" role="dialog" aria-label="專案詳情" hidden>
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="關閉">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="modal-body">
+        <div class="modal-visual" id="modalVisual" aria-hidden="true"></div>
+        <div class="modal-content">
+          <div class="modal-tags" id="modalTags"></div>
+          <h2 class="modal-title" id="modalTitle"></h2>
+          <div class="modal-role" id="modalRole"></div>
+          <div class="modal-section">
+            <h4>痛點 / 背景</h4>
+            <p id="modalProblem"></p>
+          </div>
+          <div class="modal-section">
+            <h4>解決方案</h4>
+            <p id="modalSolution"></p>
+          </div>
+          <div class="modal-section" id="modalOutcomeSection">
+            <h4>成果亮點</h4>
+            <ul class="modal-outcomes" id="modalOutcomes"></ul>
+          </div>
+          <div class="modal-section">
+            <h4>技術棧</h4>
+            <div class="modal-tech" id="modalTech"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- ═══════════════════════════════ FOOTER ══════════════════════════════ -->
   <footer id="footer">

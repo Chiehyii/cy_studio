@@ -1226,6 +1226,176 @@ section {
 .footer-tagline { font-style: italic; }
 
 /* ══════════════════════════════════════════════════════════
+   PROJECT MODAL
+══════════════════════════════════════════════════════════ */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(46, 40, 32, 0.6);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--sp-5);
+  opacity: 0;
+  transition: opacity var(--t-base) var(--ease-out);
+}
+.modal-backdrop[hidden] { display: none; }
+.modal-backdrop.visible { opacity: 1; }
+
+.modal-card {
+  position: relative;
+  width: 100%;
+  max-width: 860px;
+  max-height: 90svh;
+  background: var(--bg);
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-xl);
+  transform: translateY(24px) scale(0.98);
+  transition: transform var(--t-slow) var(--ease-out);
+  display: flex;
+  flex-direction: column;
+}
+.modal-backdrop.visible .modal-card {
+  transform: translateY(0) scale(1);
+}
+
+.modal-close {
+  position: absolute;
+  top: var(--sp-5);
+  right: var(--sp-5);
+  z-index: 10;
+  width: 36px; height: 36px;
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-2);
+  transition: background var(--t-fast), color var(--t-fast);
+}
+.modal-close:hover { background: var(--text); color: var(--bg); }
+.modal-close svg { width: 16px; height: 16px; }
+
+.modal-body {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  overflow: hidden;
+  flex: 1;
+  min-height: 0;
+}
+
+.modal-visual {
+  flex-shrink: 0;
+  min-height: 220px;
+}
+.modal-visual.pf-visual-ai1  { background: linear-gradient(160deg, #2E3D36, #3D5148); }
+.modal-visual.pf-visual-web1 { background: linear-gradient(160deg, #EDE8DF, #D9D0C4); }
+.modal-visual.pf-visual-web2 { background: linear-gradient(160deg, #3A4A5C, #4A5E72); }
+.modal-visual.pf-visual-ai2  { background: linear-gradient(160deg, #3D3534, #524847); }
+
+.modal-content {
+  padding: var(--sp-10) var(--sp-8) var(--sp-8);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.modal-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  margin-bottom: var(--sp-4);
+}
+.modal-tags span {
+  padding: 3px 10px;
+  border-radius: var(--r-full);
+  font-size: 0.72rem;
+  font-weight: 500;
+}
+.modal-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--text);
+  margin-bottom: var(--sp-2);
+}
+.modal-role {
+  display: inline-block;
+  padding: 4px 12px;
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-full);
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--text-3);
+  margin-bottom: var(--sp-6);
+}
+.modal-section {
+  margin-bottom: var(--sp-5);
+  padding-bottom: var(--sp-5);
+  border-bottom: 1px solid var(--border);
+}
+.modal-section:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+.modal-section h4 {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-3);
+  margin-bottom: var(--sp-2);
+}
+.modal-section p {
+  font-size: 0.9rem;
+  color: var(--text-2);
+  line-height: 1.8;
+}
+.modal-outcomes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+.modal-outcomes li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-2);
+  font-size: 0.9rem;
+  color: var(--text-2);
+  line-height: 1.6;
+}
+.modal-outcomes li::before {
+  content: '✦';
+  color: var(--sage);
+  font-size: 0.65rem;
+  flex-shrink: 0;
+  margin-top: 5px;
+}
+.modal-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+.modal-tech span {
+  padding: 5px 12px;
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--text-2);
+}
+
+@media (max-width: 640px) {
+  .modal-body { grid-template-columns: 1fr; }
+  .modal-visual { min-height: 160px; }
+  .modal-content { padding: var(--sp-6); }
+}
+
+/* ══════════════════════════════════════════════════════════
    RESPONSIVE — TABLET (≤ 1024px)
 ══════════════════════════════════════════════════════════ */
 @media (max-width: 1024px) {
