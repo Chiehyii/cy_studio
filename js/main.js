@@ -281,7 +281,6 @@ const PROJECTS = {
     role:     'UI/UX 設計 & 前端開發',
     tags:     [{ text: '網頁開發', cls: 'tag-web' }, { text: 'UI/UX', cls: 'tag-design' }, { text: 'HTML/CSS' }],
     visual:   'pf-visual-web1',
-    imgUrl:   'https://drive.google.com/uc?export=view&id=1VwNwX20Y9g2rn3U6tr1SkiPHL_7azdWp',
     problem:  '校務研究中心原無對外網頁，研究成果、中心簡介、聯絡方式等資訊散落各處，難以對外建立專業形象，也不利於跨單位合作推廣。',
     solution: '從資訊架構設計開始，梳理中心的核心業務與對外溝通需求，以符合學術機構氣質的視覺語言（沉穩色系、清晰排版）設計並開發官方網頁，確保在各裝置上皆有良好的瀏覽體驗。',
     outcomes: ['建立中心對外的專業數位形象', '資訊架構清晰，訪客可快速找到所需內容', '全 RWD 設計，手機瀏覽體驗完整'],
