@@ -231,22 +231,32 @@ function initContactForm() {
     });
     if (!valid) return;
 
-    // Simulate send (replace with real endpoint)
     const btnText    = $('.btn-text', submitBtn);
     const btnLoading = $('.btn-loading', submitBtn);
     btnText.hidden    = true;
     btnLoading.hidden = false;
     submitBtn.disabled = true;
 
-    await new Promise(r => setTimeout(r, 1200));
+    try {
+      const data = new FormData(form);
+      const res  = await fetch('https://formspree.io/f/xaqzybkn', {
+        method:  'POST',
+        body:    data,
+        headers: { Accept: 'application/json' },
+      });
 
-    form.reset();
-    successMsg.hidden   = false;
-    btnText.hidden      = false;
-    btnLoading.hidden   = true;
-    submitBtn.disabled  = false;
+      if (!res.ok) throw new Error('send failed');
 
-    setTimeout(() => { successMsg.hidden = true; }, 6000);
+      form.reset();
+      successMsg.hidden = false;
+      setTimeout(() => { successMsg.hidden = true; }, 6000);
+    } catch {
+      alert('訊息傳送失敗，請直接來信至 your@email.com');
+    } finally {
+      btnText.hidden    = false;
+      btnLoading.hidden = true;
+      submitBtn.disabled = false;
+    }
   });
 }
 
