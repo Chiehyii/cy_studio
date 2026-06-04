@@ -1263,6 +1263,17 @@ section {
   transform: translateY(0) scale(1);
 }
 
+/* Portfolio card real screenshot */
+.pf-thumb-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
 .modal-close {
   position: absolute;
   top: var(--sp-5);
@@ -1334,6 +1345,30 @@ section {
   color: var(--text-3);
   margin-bottom: var(--sp-6);
 }
+/* Modal visual with real image */
+.modal-visual-img {
+  background: var(--bg-3);
+  overflow: hidden;
+}
+.modal-visual-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+/* Modal demo button */
+.modal-demo {
+  margin-bottom: var(--sp-6);
+}
+.modal-demo[hidden] { display: none; }
+.modal-demo-btn {
+  padding: 11px 24px;
+  font-size: 0.875rem;
+  gap: var(--sp-2);
+}
+
 .modal-section {
   margin-bottom: var(--sp-5);
   padding-bottom: var(--sp-5);

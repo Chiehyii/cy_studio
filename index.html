@@ -314,20 +314,7 @@
         <article class="pf-item reveal" data-category="web design">
           <div class="pf-card" data-project="web1">
             <div class="pf-visual pf-visual-web1" aria-hidden="true">
-              <div class="vis-browser">
-                <div class="browser-bar">
-                  <span class="dot d-r"></span><span class="dot d-y"></span><span class="dot d-g"></span>
-                </div>
-                <div class="browser-body">
-                  <div class="bb-hero"></div>
-                  <div class="bb-cols">
-                    <div class="bb-col bb-wide"></div>
-                    <div class="bb-col"></div>
-                  </div>
-                  <div class="bb-row"></div>
-                  <div class="bb-row short"></div>
-                </div>
-              </div>
+              <img class="pf-thumb-img" src="https://drive.google.com/uc?export=view&id=1VwNwX20Y9g2rn3U6tr1SkiPHL_7azdWp" alt="校務研究中心網頁截圖" loading="lazy" />
               <div class="pf-overlay">
                 <span class="pf-view-btn">查看詳情</span>
               </div>
@@ -336,57 +323,25 @@
               <div class="pf-tags">
                 <span class="tag-web">網頁開發</span>
                 <span class="tag-design">UI/UX</span>
-                <span>Vue.js</span>
+                <span>HTML/CSS</span>
               </div>
-              <h3>室內設計工作室<br />品牌形象官網</h3>
-              <p>以莫蘭迪色調打造極簡形象官網，搭配 GSAP 滾動動效與 Lenis 平滑捲動，完美詮釋品牌質感。</p>
+              <h3>大學校務研究中心<br />官方網頁設計</h3>
+              <p>協助學校校務研究中心建立官方網頁，統整研究成果與中心資訊，打造符合學術機構氣質的專業形象。</p>
               <div class="pf-tech-row">
-                <span>Vue 3</span><span>GSAP</span><span>Figma</span><span>RWD</span>
+                <span>HTML/CSS</span><span>JavaScript</span><span>Figma</span><span>RWD</span>
               </div>
             </div>
           </div>
         </article>
 
         <!-- Project 3 -->
-        <article class="pf-item reveal" data-category="web">
-          <div class="pf-card" data-project="web2">
-            <div class="pf-visual pf-visual-web2" aria-hidden="true">
-              <div class="vis-dashboard">
-                <div class="dash-header"></div>
-                <div class="dash-stats">
-                  <div class="dash-stat-card"></div>
-                  <div class="dash-stat-card"></div>
-                  <div class="dash-stat-card"></div>
-                </div>
-                <div class="dash-chart"></div>
-              </div>
-              <div class="pf-overlay">
-                <span class="pf-view-btn">查看詳情</span>
-              </div>
-            </div>
-            <div class="pf-info">
-              <div class="pf-tags">
-                <span class="tag-web">網頁開發</span>
-                <span>Web App</span>
-                <span>React</span>
-              </div>
-              <h3>活動報名與票務<br />管理 Web App</h3>
-              <p>為教育機構打造的多角色報名管理平台，支援即時通知、資料匯出、付款串接，管理效率提升 60%。</p>
-              <div class="pf-tech-row">
-                <span>React</span><span>Node.js</span><span>PostgreSQL</span><span>Stripe</span>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 4 -->
         <article class="pf-item reveal" data-category="ai">
           <div class="pf-card" data-project="ai2">
             <div class="pf-visual pf-visual-ai2" aria-hidden="true">
               <div class="vis-chat">
-                <div class="chat-msg user">請問退費政策？</div>
-                <div class="chat-msg ai">根據規章第三條，您可在...</div>
-                <div class="chat-msg user">謝謝！有幫助到</div>
+                <div class="chat-msg user">圖書館今天幾點關？</div>
+                <div class="chat-msg ai">圖書館今日開放至晚間 10 點，假日為下午 6 點...</div>
+                <div class="chat-msg user">好的謝謝！</div>
                 <div class="chat-msg ai typing">
                   <span></span><span></span><span></span>
                 </div>
@@ -398,13 +353,13 @@
             <div class="pf-info">
               <div class="pf-tags">
                 <span class="tag-ai">AI 系統</span>
+                <span>LINE Bot</span>
                 <span>RAG</span>
-                <span>客服機器人</span>
               </div>
-              <h3>電商平台內嵌式<br />AI 智能客服系統</h3>
-              <p>串接企業 FAQ 文檔與商品資料庫，建立高準確率 RAG 客服助理，客服回應速度提升 80%，人力成本降低 40%。</p>
+              <h3>校園生活<br />LINE Bot 智能客服</h3>
+              <p>以 LINE Bot 為介面、RAG 架構為核心，讓學生直接在 LINE 上詢問校園生活相關問題並獲得精準回答。</p>
               <div class="pf-tech-row">
-                <span>Python</span><span>ChromaDB</span><span>OpenAI</span><span>FastAPI</span>
+                <span>Python</span><span>LINE Bot SDK</span><span>RAG</span><span>FastAPI</span>
               </div>
             </div>
           </div>
@@ -638,6 +593,11 @@
           <div class="modal-tags" id="modalTags"></div>
           <h2 class="modal-title" id="modalTitle"></h2>
           <div class="modal-role" id="modalRole"></div>
+          <div class="modal-demo" id="modalDemo" hidden>
+            <a href="#" id="modalDemoLink" target="_blank" rel="noopener noreferrer" class="btn btn-primary modal-demo-btn">
+              <span id="modalDemoLabel">觀看 Demo</span>
+            </a>
+          </div>
           <div class="modal-section">
             <h4>痛點 / 背景</h4>
             <p id="modalProblem"></p>
