@@ -742,10 +742,10 @@ section {
   height: 220px;
   overflow: hidden;
 }
-.pf-visual-ai1  { background: linear-gradient(135deg, #2E3D36, #3D5148); }
-.pf-visual-web1 { background: linear-gradient(135deg, #EDE8DF, #D9D0C4); }
+.pf-visual-ai1  { background: linear-gradient(135deg, #3d3d3d, #3d3d3d); }
+.pf-visual-web1 { background: linear-gradient(135deg, #c1cfe1, #c1cfe1); }
 .pf-visual-web2 { background: linear-gradient(135deg, #3A4A5C, #4A5E72); }
-.pf-visual-ai2  { background: linear-gradient(135deg, #3D3534, #524847); }
+.pf-visual-ai2  { background: linear-gradient(135deg, #d3dbca, #d3dbca); }
 
 .pf-overlay {
   position: absolute;
@@ -931,45 +931,6 @@ section {
   letter-spacing: 0.02em;
 }
 
-/* ══════════════════════════════════════════════════════════
-   TECH STACK
-══════════════════════════════════════════════════════════ */
-#tech { background: var(--bg); }
-.tech-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: var(--sp-6);
-}
-.tech-group {
-  padding: var(--sp-8);
-  background: var(--bg-2);
-  border: 1px solid var(--border);
-  border-radius: var(--r-xl);
-}
-.tech-group-title {
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--text-3);
-  margin-bottom: var(--sp-6);
-  padding-bottom: var(--sp-4);
-  border-bottom: 1px solid var(--border);
-}
-.tech-items { display: flex; flex-direction: column; gap: var(--sp-3); }
-.tech-item {
-  display: flex;
-  align-items: center;
-  gap: var(--sp-3);
-  font-size: 0.9rem;
-  font-weight: 500;
-  color: var(--text-2);
-  padding: var(--sp-2) var(--sp-3);
-  border-radius: var(--r-sm);
-  transition: background var(--t-fast), color var(--t-fast);
-}
-.tech-item:hover { background: var(--bg); color: var(--text); }
-.ti-icon { font-size: 1rem; line-height: 1; flex-shrink: 0; }
 
 /* ══════════════════════════════════════════════════════════
    PROCESS
@@ -1304,10 +1265,10 @@ section {
   flex-shrink: 0;
   min-height: 220px;
 }
-.modal-visual.pf-visual-ai1  { background: linear-gradient(160deg, #2E3D36, #3D5148); }
-.modal-visual.pf-visual-web1 { background: linear-gradient(160deg, #EDE8DF, #D9D0C4); }
+.modal-visual.pf-visual-ai1  { background: linear-gradient(160deg, #3d3d3d, #3d3d3d); }
+.modal-visual.pf-visual-web1 { background: linear-gradient(160deg, #c1cfe1, #c1cfe1); }
 .modal-visual.pf-visual-web2 { background: linear-gradient(160deg, #3A4A5C, #4A5E72); }
-.modal-visual.pf-visual-ai2  { background: linear-gradient(160deg, #3D3534, #524847); }
+.modal-visual.pf-visual-ai2  { background: linear-gradient(160deg, #d3dbca, #d3dbca); }
 
 .modal-content {
   padding: var(--sp-10) var(--sp-8) var(--sp-8);
@@ -1437,7 +1398,6 @@ section {
   .about-grid  { grid-template-columns: 1fr; gap: var(--sp-10); }
   .about-visual { display: none; }
   .services-grid { grid-template-columns: 1fr; }
-  .tech-grid { grid-template-columns: repeat(2, 1fr); }
   .process-track { flex-direction: column; gap: var(--sp-4); }
   .process-connector { display: none; }
   .contact-grid { grid-template-columns: 1fr; gap: var(--sp-10); }
@@ -1481,8 +1441,6 @@ section {
   /* Portfolio */
   .portfolio-grid { grid-template-columns: 1fr; }
 
-  /* Tech */
-  .tech-grid { grid-template-columns: 1fr; }
 
   /* Process */
   .process-step { padding: var(--sp-5); }
