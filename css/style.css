@@ -935,7 +935,7 @@ section {
 /* ══════════════════════════════════════════════════════════
    PROCESS
 ══════════════════════════════════════════════════════════ */
-#process { background: var(--bg-2); }
+#process { background: var(--bg); }
 .process-track {
   display: flex;
   align-items: flex-start;
@@ -985,7 +985,7 @@ section {
 /* ══════════════════════════════════════════════════════════
    FAQ
 ══════════════════════════════════════════════════════════ */
-#faq { background: var(--bg); }
+#faq { background: var(--bg-2); }
 .faq-list {
   max-width: 780px;
   margin: 0 auto;
@@ -1038,7 +1038,7 @@ section {
 /* ══════════════════════════════════════════════════════════
    CONTACT
 ══════════════════════════════════════════════════════════ */
-#contact { background: var(--bg-2); }
+#contact { background: var(--bg); }
 .contact-grid {
   display: grid;
   grid-template-columns: 1fr 1.4fr;
